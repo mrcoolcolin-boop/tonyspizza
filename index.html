@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tony's Pizza | Best Pizza in Atlanta</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; }
+    .hero { background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://picsum.photos/id/1080/2000/1200'); background-size: cover; }
+  </style>
+</head>
+<body class="bg-gray-50">
+
+  <!-- Navigation -->
+  <nav class="bg-red-700 text-white sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Tony's Pizza</h1>
+      <div class="space-x-6">
+        <a href="#menu" class="hover:text-yellow-300">Menu</a>
+        <a href="#hours" class="hover:text-yellow-300">Hours</a>
+        <a href="#contact" class="hover:text-yellow-300">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero h-screen flex items-center text-white">
+    <div class="max-w-4xl mx-auto text-center px-6">
+      <h2 class="text-6xl font-bold mb-4">Best Pizza in Atlanta</h2>
+      <p class="text-2xl mb-8">Fresh ingredients • Made with love • Since 2015</p>
+      <a href="#contact" class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold text-xl px-10 py-4 rounded-full inline-block">
+        Order Now
+      </a>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Our Menu</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-100 p-6 rounded-xl">
+          <h3 class="font-bold text-xl mb-4">Margherita</h3>
+          <p class="text-gray-600 mb-4">$14.99</p>
+          <p>Fresh mozzarella, basil, tomato sauce</p>
+        </div>
+        <div class="bg-gray-100 p-6 rounded-xl">
+          <h3 class="font-bold text-xl mb-4">Pepperoni</h3>
+          <p class="text-gray-600 mb-4">$16.99</p>
+          <p>Classic pepperoni, mozzarella</p>
+        </div>
+        <div class="bg-gray-100 p-6 rounded-xl">
+          <h3 class="font-bold text-xl mb-4">Meat Lovers</h3>
+          <p class="text-gray-600 mb-4">$18.99</p>
+          <p>Sausage, bacon, pepperoni, ham</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hours & Location -->
+  <section id="hours" class="py-20 bg-gray-900 text-white">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+      <div>
+        <h2 class="text-4xl font-bold mb-8">Hours</h2>
+        <p class="text-lg">Monday - Sunday: 11:00 AM - 10:00 PM</p>
+      </div>
+      <div>
+        <h2 class="text-4xl font-bold mb-8">Location</h2>
+        <p class="text-lg">123 Peachtree Street, Atlanta, GA 30303</p>
+        <p class="mt-4">(404) 555-0123</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 bg-white">
+    <div class="max-w-2xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-8">Get In Touch</h2>
+      <form class="space-y-6">
+        <input type="text" placeholder="Your Name" class="w-full p-4 border rounded-xl">
+        <input type="email" placeholder="Email" class="w-full p-4 border rounded-xl">
+        <textarea placeholder="Message" rows="5" class="w-full p-4 border rounded-xl"></textarea>
+        <button type="button" onclick="alert('Thank you! We will reply soon.')" 
+                class="bg-red-700 text-white w-full py-4 rounded-xl font-bold text-lg">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 text-white py-8 text-center">
+    <p>© 2026 Tony's Pizza • Atlanta, Georgia</p>
+  </footer>
+</body>
+</html>
